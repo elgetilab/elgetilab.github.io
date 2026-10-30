@@ -23,6 +23,50 @@ TEXT
 <br><br>
 <hr>
 --->
+<!--- TiBS review: publish once it is online
+<h3 class="f3">Review accepted in Trends in Biochemical Sciences</h3>
+<i>October 30, 2026</i>
+<br><br>
+
+Our review <i>"Receptors as Biological Sensors: A Function-Centered Framework"</i>, written together with Torsten Schöneberg, Gunnar Kleinau, Norbert Sträter, Martin Lohse and Patrick Scheerer, was accepted in Trends in Biochemical Sciences. More once it is online!
+<br><br>
+<hr>
+--->
+
+<h3 class="f3">Mahdi's MBD2 paper published in Nucleic Acids Research</h3>
+<i>October 13, 2026</i>
+<br><br>
+
+How does a protein find and hold on to one specific mark in the genome? The epigenetic reader MBD2 selectively binds methylated CpG sites in DNA. Using extensive molecular dynamics simulations, our former postdoc Mahdi and coworkers watched MBD2 slide onto its target site within microseconds, and found that once bound it switches between two distinct stable states. Serine 189 acts as the switch: when it loses contact with the methylated DNA backbone, the protein shifts into a second state that binds less tightly but is just as selective. Complementary NMR and fluorescence polarization experiments confirmed the prediction.
+
+A great collaboration with Erlangen, Potsdam and Chapel Hill. Read the full story in [Nucleic Acids Research](https://doi.org/10.1093/nar/gkag952). Congrats, Mahdi!
+<br><br>
+<hr>
+
+<h3 class="f3">New paper in Structure: hidden GPCR conformations</h3>
+<i>September 29, 2026</i>
+<br><br>
+
+<center>
+<img src="../img/Structure2026.png" width="600"></img>
+</center>
+
+Intra-arrestin biased ligands of the angiotensin receptor AT1R can steer how the receptor engages β-arrestin. The ligand TRV026, for example, lets β-arrestin-1 bind the receptor tail but keeps it away from the receptor core. To see what the receptor looks like in this state, Julia built a computational protocol that combines our DEER data with deep learning-based structure prediction and molecular dynamics simulations. The result: all-atom models of TRV026-bound AT1R. A new clustering method then reveals which ligand-receptor contacts drive high-affinity binding and bias.
+
+The approach is general. It can be used to check neural-network predictions against experiment, capture rare signaling states of membrane proteins, and point to receptor conformations worth targeting with new drugs.
+
+Read it open access in [Structure](https://doi.org/10.1016/j.str.2026.09.003). Congrats, Julia!
+<br><br>
+<hr>
+
+<h3 class="f3">New preprint: small-molecule allosteric modulators of AT1R</h3>
+<i>July 16, 2026</i>
+<br><br>
+
+Angiotensin receptor blockers are a mainstay of cardiovascular and renal medicine. In a new [preprint](https://doi.org/10.64898/2026.07.15.736838) with the Lefkowitz lab at Duke and many colleagues, we describe the first small-molecule allosteric ligands of AT1R. Cryo-EM, DEER spectroscopy, molecular dynamics and mutagenesis together show where they bind and how they tune G protein and β-arrestin signaling in different directions.
+<br><br>
+<hr>
+
 <h3 class="f3">Lab internship</h3>
 <i>June 26, 2026</i>
 <center>
@@ -40,24 +84,6 @@ Carlotta joined our lab for a three-week internship as part of the BCH-0815 teac
 </center>
 
 On Sunday the lab swapped the bench and keyboard for bow and arrows. We spent the afternoon at an archery course on the Störmthaler See, followed by a picnic on the shore. One of the nicest lakes around Leipzig, and good weather to match.
-
-<h3 class="f3">Research Festival of Life Sciences in Leipzig</h3>
-<i>June 18, 2026</i>
-<br><br> 
-
-<center>
-<img src="../img/research_festival_leipzig2026.png" width="800"></img>
-</center>
-
-The Research Festival of Life Sciences in Leipzig is over, and our group was right in the middle of it with two posters:
-
-- <i>"Enabling Nanomolar Affinity Measurements with EPR: From Model Proteins to GPCR Drug Targets"</i>
-- <i>"Decoding GPCR Biased Signaling: Hidden Conformations Revealed by EPR Spectroscopy, Deep Learning, and Molecular Dynamics"</i>
-
-One project is all wet-lab, the other lives on the computer, and the two fit together nicely: spectroscopy and simulation pulling in the same direction toward better GPCR drugs.
-
-The day itself? Sunny, gorgeous, and frankly a bit too hot. The lunchtime ice cream break was less a treat than a survival strategy.
-
 <br><br>
 <hr>
 
@@ -77,6 +103,26 @@ started his lab in Leipzig. With computational help from Julia and Alex at Leipz
 the intricate mechanism of gating. It's rather subtle changes of the barrel shape.
 
 Read the full story in [Protein Science](http://dx.doi.org/10.1002/pro.70677) and congrats to everyone involved!
+<br><br>
+<hr>
+
+<h3 class="f3">Research Festival of Life Sciences in Leipzig</h3>
+<i>June 18, 2026</i>
+<br><br> 
+
+<center>
+<img src="../img/research_festival_leipzig2026.png" width="800"></img>
+</center>
+
+The Research Festival of Life Sciences in Leipzig is over, and our group was right in the middle of it with two posters:
+
+- <i>"Enabling Nanomolar Affinity Measurements with EPR: From Model Proteins to GPCR Drug Targets"</i>
+- <i>"Decoding GPCR Biased Signaling: Hidden Conformations Revealed by EPR Spectroscopy, Deep Learning, and Molecular Dynamics"</i>
+
+One project is all wet-lab, the other lives on the computer, and the two fit together nicely: spectroscopy and simulation pulling in the same direction toward better GPCR drugs.
+
+The day itself? Sunny, gorgeous, and frankly a bit too hot. The lunchtime ice cream break was less a treat than a survival strategy.
+
 <br><br>
 <hr>
 

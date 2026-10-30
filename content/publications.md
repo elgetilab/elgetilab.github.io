@@ -10,17 +10,20 @@ title: Publications
 
 *co-first author, ‡corresponding author
 
-Bergdoll L, **Elgeti M**\*‡, **Belyaeva J**, Zlobin A, Duneau JP, Hubbell WL, Abramson J. Elliptical β-barrel deformation underlies gating in VDAC1. (2026) *Protein Science 35(7):* e70677. <br>[read online](http://dx.doi.org/10.1002/pro.70677)
+Schöneberg T, Kleinau G, **Elgeti M**, Sträter N, Lohse MJ, Scheerer P. Receptors as Biological Sensors: A Function-Centered Framework. *Trends in Biochemical Sciences. Accepted*
 
-**Belyaeva J** & **Elgeti M**‡. Reconstructing hidden GPCR conformations and ligand binding modes through integrative DEER modeling. *Under review*
+Volkenandt S, **Belyaeva J**, Li T, **Elgeti M**, Metzler R, Imhof P, Williams DC Jr, **Bagherpoor Helabad M**. Exploring the bistable equilibrium of methylated CpG DNA recognition by the MBD2 protein. (2026) *Nucleic Acids Research 54 (19):* gkag952. <br>[read online](https://doi.org/10.1093/nar/gkag952) | [preprint](https://doi.org/10.1101/2025.06.30.662303)
+
+**Belyaeva J** & **Elgeti M**‡. Reconstructing hidden GPCR conformations and ligand binding modes through integrative DEER modeling. (2026) *Structure,* online ahead of print. <br>[read online](https://doi.org/10.1016/j.str.2026.09.003)
+
+Liu S, Xiao P, **Elgeti M**, Fine EJ, Lucero EY, Vestergaard M, Wang J, Jyothidasan A, Li A, Qu C, Olsen E, Mazis G, Madsen JK, Suomivuori CM, Kim J, Pakharukova N, Rahman R, Kereliuk SM, Koch WJ, Strachan RT, Staus DP, Masoudi A, Hubbell WL, Kahsai AW, Dror RO, Rockman HA, Sun JP, Ahn S, Lefkowitz RJ. Conformational Basis of Functionally Selective Allosteric Modulation of the Angiotensin II type 1 Receptor by Small Molecules. (2026) *bioRxiv* 2026.07.15.736838. <br>[preprint](https://doi.org/10.64898/2026.07.15.736838)
+
+Bergdoll L, **Elgeti M**\*‡, **Belyaeva J**, Zlobin A, Duneau JP, Hubbell WL, Abramson J. Elliptical β-barrel deformation underlies gating in VDAC1. (2026) *Protein Science 35(7):* e70677. <br>[read online](http://dx.doi.org/10.1002/pro.70677)
 
 **Elgeti M**‡, **Belyaeva J**\*, **Bagherpoor Helabad M**, Staus DP, Wingler LM‡. Angiotensin receptor conformations stabilized by biased ligands differentially modulate β-arrestin interactions. (2026) *Journal of Biological Chemistry 302 (2):* 111117. <br>[read online](https://doi.org/10.1016/j.jbc.2025.111117) | [preprint](https://doi.org/10.1101/2025.05.28.656666)
 
 Gupta V, Laugwitz J, Sklodowski M, Voitel M, Sala D, Kaiser A, **Elgeti M**, Meiler J, Huster D, Beck-Sickinger AG, Schmidt P, Penk A. Structural insights into the binding modes of arrestin-3 finger loop to the neuropeptide Y1 and Y2 receptors.  (2025). *Structure, 33 (10):* 1728-1738. 
 <br>[read online](https://www.cell.com/structure/fulltext/S0969-2126(25)00260-6)
-
-Volkenandt S, **Belyaeva J**, Li T, **Elgeti M**, Metzler R, Imhof P, Williams DC Jr, **Helabad MB** (2025). Exploring the Bistable Equilibrium of Methylated CpG DNA Recognition by the MBD2 Protein. *bioRxiv* 2025.06.30.662303.
-<br>[preprint](https://doi.org/10.1101/2025.06.30.662303)
 
 **Belyaeva J, Elgeti M**‡. Exploring protein structural ensembles: Integration of sparse experimental data from electron paramagnetic resonance spectroscopy with molecular modeling methods. (2024). *eLife, 13:* e99770. 
 <br>[read online]( https://doi.org/10.7554/eLife.99770)
