@@ -33,7 +33,6 @@ Carlotta joined our lab for a three-week internship as part of the BCH-0815 teac
 <i>We were happy to have you around, Carlotta!</i>
 <br><br>
 <hr>
-##############################
 <h3 class="f3">Lab outing</h3>
 <i>June 21, 2026</i>
 <center>
