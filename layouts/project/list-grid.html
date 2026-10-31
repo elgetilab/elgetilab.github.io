@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{ $caller := . }}
+<main class="page-main pa4" role="main">
+  <section class="blog-intro mw8 center tc mb5">
+    <h2 class="f2 f1-ns lh-solid center fw4">{{ .Title }}</h2>
+    <p class="f6 f5-ns measure lh-copy center">{{ .Description }}</p>
+    {{ if .Params.show_author_byline }}<p class="f7 measure lh-copy tc center i">{{ if .Params.author }}Written by {{ .Params.author }}{{ end }}</p>{{ end }}
+  </section>
+  {{ $pages := (where .RegularPagesRecursive "Type" "project") }}
+  <section class="blog-content db flex-ns flex-row-ns flex-wrap-ns items-start mw8 center">
+    {{ range $pages }}
+      {{ if not .Params.former }}
+        {{ .Scratch.Set "$root" $caller }}
+        {{ partial "shared/summary-grid" . }}
+      {{ end }}
+    {{ end }}
+  </section>
+  {{ $former := 0 }}
+  {{ range $pages }}{{ if .Params.former }}{{ $former = add $former 1 }}{{ end }}{{ end }}
+  {{ if gt $former 0 }}
+  <section class="mw8 center tl mt6 mb4 ph3">
+    <h2 class="f3 f2-ns lh-solid fw4">Former lab members</h2>
+  </section>
+  <section class="mw8 center tl ph3">
+    <ul class="list pl0 f5 lh-copy">
+    {{ range $pages }}
+      {{ if .Params.former }}
+        <li class="mb2"><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.excerpt }} · <span class="f6">{{ . }}</span>{{ end }}</li>
+      {{ end }}
+    {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+</main>
+{{ end }}
