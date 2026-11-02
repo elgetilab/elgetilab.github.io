@@ -25,7 +25,7 @@
     <ul class="list pl0 f5 lh-copy">
     {{ range $pages }}
       {{ if .Params.former }}
-        <li class="mb2"><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.excerpt }} · <span class="f6">{{ . }}</span>{{ end }}</li>
+        <li class="mb2">{{ .Title }}{{ with .Params.excerpt }} · <span class="f6">{{ . }}</span>{{ end }}{{ range .Params.links }} · <a class="f6" href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ end }}</li>
       {{ end }}
     {{ end }}
     </ul>

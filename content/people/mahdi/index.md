@@ -3,6 +3,11 @@ title: "Mahdi B. Helabad"
 subtitle: "Former Postdoctoral Scholar"
 excerpt: "Former Postdoctoral Scholar, now Group Leader in Halle"
 former: true
+# former members get no profile page, only an entry in the list on the People page
+_build:
+  render: never
+  list: always
+  publishResources: false
 weight: 100
 author: ""
 draft: false
@@ -11,11 +16,11 @@ layout: single
 links:
 - icon: google-scholar
   icon_pack: ai
-  name: google scholar
+  name: Google Scholar
   url: https://scholar.google.de/citations?user=QRQ68IgAAAAJ&hl=en
 - icon: linkedin
   icon_pack: fab
-  name: linkedin
+  name: LinkedIn
   url: https://www.linkedin.com/in/mahdi-bagherpoor-helabad-0a497275/
 ---
 <center>

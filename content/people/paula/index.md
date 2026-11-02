@@ -3,6 +3,11 @@ title: "Paula Kosel"
 subtitle: "Former Lab Manager"
 excerpt: "Former Lab Manager, now in the Department of Virology"
 former: true
+# former members get no profile page, only an entry in the list on the People page
+_build:
+  render: never
+  list: always
+  publishResources: false
 weight: 102
 author: ""
 draft: false
