@@ -10,7 +10,13 @@ title: Publications
 
 *co-first author, ‡corresponding author
 
-Schöneberg T, Kleinau G, **Elgeti M**, Sträter N, Lohse MJ, Scheerer P. Receptors as Biological Sensors: A Function-Centered Framework. *Trends in Biochemical Sciences. Accepted*
+Selman E\*, Kornblueh J\*, **Elgeti M**, Gerhards L, Solov'yov IA. Position-dependent conformational landscapes of flavin–tryptophan pairs in designed magnetosensitive protein maquettes. (2026) *ChemRxiv*. <br>[preprint](https://doi.org/10.26434/chemrxiv.15012238/v1)
+
+Kampik V, Ammenwerth S, **Elgeti M**‡, Wölk C. Design of colipids with controlled lateral distance of head group moieties for targeting strategies in the field of lipid-based nanoparticles. (2026) *bioRxiv* 2026.11.09.765079. <br>[preprint](https://doi.org/10.64898/2026.11.09.765079)
+
+Schöneberg T, Kleinau G, **Elgeti M**, Sträter N, Lohse MJ, Scheerer P. Receptors as biological sensors: a function-centered framework. (2026) *Trends in Biochemical Sciences,* in press. <br>[read online](https://doi.org/10.1016/j.tibs.2026.10.012)
+
+**Fischer M**, Meiler J, **Elgeti M**‡. MuninAI: a self-hosted agentic framework for independent research groups. (2026) *arXiv* 2610.23480. <br>[preprint](https://arxiv.org/abs/2610.23480)
 
 Volkenandt S, **Belyaeva J**, Li T, **Elgeti M**, Metzler R, Imhof P, Williams DC Jr, **Bagherpoor Helabad M**. Exploring the bistable equilibrium of methylated CpG DNA recognition by the MBD2 protein. (2026) *Nucleic Acids Research 54 (19):* gkag952. <br>[read online](https://doi.org/10.1093/nar/gkag952) | [preprint](https://doi.org/10.1101/2025.06.30.662303)
 
@@ -22,13 +28,13 @@ Bergdoll L, **Elgeti M**\*‡, **Belyaeva J**, Zlobin A, Duneau JP, Hubbell WL, 
 
 **Elgeti M**‡, **Belyaeva J**\*, **Bagherpoor Helabad M**, Staus DP, Wingler LM‡. Angiotensin receptor conformations stabilized by biased ligands differentially modulate β-arrestin interactions. (2026) *Journal of Biological Chemistry 302 (2):* 111117. <br>[read online](https://doi.org/10.1016/j.jbc.2025.111117) | [preprint](https://doi.org/10.1101/2025.05.28.656666)
 
-Gupta V, Laugwitz J, Sklodowski M, Voitel M, Sala D, Kaiser A, **Elgeti M**, Meiler J, Huster D, Beck-Sickinger AG, Schmidt P, Penk A. Structural insights into the binding modes of arrestin-3 finger loop to the neuropeptide Y1 and Y2 receptors.  (2025). *Structure, 33 (10):* 1728-1738. 
+Gupta V, Laugwitz JM, Sklodowski M, Voitel M, Sala D, Kaiser A, **Elgeti M**, Meiler J, Huster D, Beck-Sickinger AG, Schmidt P, Penk A. Structural insights into the binding modes of arrestin-3 finger loop to the neuropeptide Y1 and Y2 receptors.  (2025). *Structure, 33 (10):* 1728-1738. 
 <br>[read online](https://www.cell.com/structure/fulltext/S0969-2126(25)00260-6)
 
 **Belyaeva J, Elgeti M**‡. Exploring protein structural ensembles: Integration of sparse experimental data from electron paramagnetic resonance spectroscopy with molecular modeling methods. (2024). *eLife, 13:* e99770. 
 <br>[read online]( https://doi.org/10.7554/eLife.99770)
 
-Zhao J, **Elgeti M**\*‡, O'Brien ES, Sár CP, El Daibani A, Heng J, Sun X, Che T, Hubbell WL, Kobilka BK, Chen C. Ligand efficacy modulates conformational dynamics of the μ-opioid receptor. (2024). *Nature, 629:* 474-480. 
+Zhao J, **Elgeti M**\*‡, O'Brien ES, Sár CP, El Daibani A, Heng J, Sun X, White E, Che T, Hubbell WL, Kobilka BK, Chen C. Ligand efficacy modulates conformational dynamics of the μ-opioid receptor. (2024). *Nature, 629:* 474-480. 
 <br>[read online](https://doi.org/10.1038/s41586-024-07295-2) | [preprint](https://www.biorxiv.org/content/10.1101/2023.04.28.538657v1)
 
 Chen M, Kálai T, Cascio D, Bridges MD, Whitelegge JP, **Elgeti M**, Hubbell WL (2024). A Highly Ordered Nitroxide Side Chain for Distance Mapping and Monitoring Slow Structural Fluctuations in Proteins. *Applied Magnetic Resonance, 55:* 251–277.
@@ -49,7 +55,7 @@ Lerch MT, Matt RA, Masureel M, **Elgeti M**, Kumar KK, Hilger D, Foys B, Kobilka
 McMahon C, Staus DP, Wingler LM, Wang J, Skiba MA, **Elgeti M**, Hubbell WL, Rockman HA, Kruse AC, Lefkowitz RJ (2020). Synthetic Nanobodies as Angiotensin Receptor Blockers. *PNAS, 117:* 20284–91.
 <br>[read online](https://www.pnas.org/doi/10.1073/pnas.2009029117)
 
-Hellwig S, Grittner U, **Elgeti M**, Wyschkon S, Fiebach JB, Krause T, Herm J, Scheitz JF, Endres M, Nolte CH, Haeusler KG, Elgeti T (2020). Evaluation of left ventricular function in patients with acute ischaemic stroke using cine cardiovascular magnetic resonance imaging. *ESC Heart Failure, 7:* 2572–2580.
+Hellwig S, Grittner U, **Elgeti M**, Wyschkon S, Nagel SN, Fiebach JB, Krause T, Herm J, Scheitz JF, Endres M, Nolte CH, Haeusler KG, Elgeti T (2020). Evaluation of left ventricular function in patients with acute ischaemic stroke using cine cardiovascular magnetic resonance imaging. *ESC Heart Failure, 7:* 2572–2580.
 <br>[read online](https://onlinelibrary.wiley.com/doi/full/10.1002/ehf2.12833)
 
 Schaafs LA, Wyschkon S, **Elgeti M**, Nagel SN, Knebel F, Steffen IG, Makowski MR, Hamm B, Elgeti T (2020). Diagnosis of Left Ventricular Diastolic Dysfunction Using Cardiac Magnetic Resonance Imaging: Comparison of Volume-Time Curves Derived from Long- and Short-Axis Cine Steady-State Free Precession Datasets. *Fortschritte auf dem Gebiet der Röntgenstrahlen und der bildgebenden Verfahren, 192:* 764–775.

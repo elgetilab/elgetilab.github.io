@@ -23,15 +23,48 @@ TEXT
 <br><br>
 <hr>
 --->
-<!--- TiBS review: publish once it is online
-<h3 class="f3">Review accepted in Trends in Biochemical Sciences</h3>
-<i>October 30, 2026</i>
+<h3 class="f3">Two new preprints: magnetosensitive maquettes and lipid nanoparticles</h3>
+<i>November 25, 2026</i>
 <br><br>
 
-Our review <i>"Receptors as Biological Sensors: A Function-Centered Framework"</i>, written together with Torsten Schöneberg, Gunnar Kleinau, Norbert Sträter, Martin Lohse and Patrick Scheerer, was accepted in Trends in Biochemical Sciences. More once it is online!
+Two collaborations went online as preprints this month:
+
+- <i>"Position-dependent conformational landscapes of flavin–tryptophan pairs in designed magnetosensitive protein maquettes"</i> with the Solov'yov group on [ChemRxiv](https://doi.org/10.26434/chemrxiv.15012238/v1). How a flavin and a tryptophan sit relative to each other inside a designed protein shapes how the pair responds to magnetic fields. This ties in with our HYP\*MOL project on flavin maquettes.
+- <i>"Design of colipids with controlled lateral distance of head group moieties for targeting strategies in the field of lipid-based nanoparticles"</i> with the Wölk group on [bioRxiv](https://doi.org/10.64898/2026.11.09.765079). New colipids that control how far apart targeting groups sit on the surface of lipid nanoparticles.
 <br><br>
 <hr>
---->
+
+<h3 class="f3">Review published in Trends in Biochemical Sciences</h3>
+<i>November 25, 2026</i>
+<br><br>
+
+Our review <i>"Receptors as biological sensors: a function-centered framework"</i>, written together with Torsten Schöneberg, Gunnar Kleinau, Norbert Sträter, Martin Lohse and Patrick Scheerer, is now online in [Trends in Biochemical Sciences](https://doi.org/10.1016/j.tibs.2026.10.012).
+<br><br>
+<hr>
+
+<h3 class="f3">Meet Munin, our research AI agent</h3>
+<i>October 16, 2026</i>
+<br><br>
+
+<center>
+<img src="../img/MuninAI.png" width="350"></img>
+</center>
+
+Munin is one of Odin's two ravens, who fly out over the world every day and bring back what they have seen. Our Munin does something similar for the lab: it is a self-hosted AI research assistant that reads, searches and computes for us. This is Markus' hard work, and the preprint describing it is now on [arXiv](https://arxiv.org/abs/2610.23480).
+
+What Munin can do:
+
+- Chat with a language model that knows our own paper collection and its citation graph
+- Literature review: search papers and the web, and answer questions with citations that trace back to passages it actually read
+- Deep research: long-running research jobs that return a cited report
+- Coding: write and run Python for data analysis
+- All of it on our own hardware with open-weight models, so unpublished data never leaves the lab
+
+On literature questions, Munin's agent harness more than doubles the accuracy of the underlying model. Munin is open source, so other groups can run it on their own papers: see [muninai.org](https://muninai.org) and the code on [GitHub](https://github.com/elgetilab/munin).
+
+We are convinced Munin will be a great help, both in our lab and across research consortia such as HYP\*MOL. Fantastic work, Markus!
+<br><br>
+<hr>
 
 <h3 class="f3">Mahdi's MBD2 paper published in Nucleic Acids Research</h3>
 <i>October 13, 2026</i>

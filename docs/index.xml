@@ -29,7 +29,7 @@ Now she is working on developing an integrative computational approach to model 
     <item>
       <title>Martin Buhlmann</title>
       <link>https://elgetilab.github.io/people/martin/</link>
-      <pubDate>Thu, 01 Jan 1970 01:08:20 +0100</pubDate>
+      <pubDate>Wed, 31 Dec 1969 19:08:20 -0500</pubDate>
       
       <guid>https://elgetilab.github.io/people/martin/</guid>
       <description>Martin completed his M.Sc. in Chemistry at the University of Leipzig in September 2024, where he conducted his master’s thesis research in the Elgeti Lab. He has since joined the lab as a PhD student.
@@ -59,7 +59,7 @@ Sebastian is working on the in silico design of a flavomaquette to study polariz
     <item>
       <title>Dilara Öğütcü</title>
       <link>https://elgetilab.github.io/people/dilara/</link>
-      <pubDate>Thu, 01 Jan 1970 01:13:18 +0100</pubDate>
+      <pubDate>Wed, 31 Dec 1969 19:13:18 -0500</pubDate>
       
       <guid>https://elgetilab.github.io/people/dilara/</guid>
       <description>Dilara joined the Elgeti Lab in the Winter semester of 2023. She completed her bachelor&amp;rsquo;s and master&amp;rsquo;s degrees in Biology at the Middle East Technical University in Turkey. She worked on adhesion GPCRs during her master&amp;rsquo;s study and subsequently gained experience in structural biology during her internship at the Rudolf Schönheimer Institute for Biochemistry at the University of Leipzig under the supervision of Dr. Sandra Berndt.
@@ -69,7 +69,7 @@ Dilara&amp;rsquo;s research is focused on understanding the dynamics of subtype 
     <item>
       <title>Ivan Yushin</title>
       <link>https://elgetilab.github.io/people/ivan/</link>
-      <pubDate>Thu, 01 Jan 1970 01:08:20 +0100</pubDate>
+      <pubDate>Wed, 31 Dec 1969 19:08:20 -0500</pubDate>
       
       <guid>https://elgetilab.github.io/people/ivan/</guid>
       <description>Ivan Yushin joined the Elgeti lab in January 2025 as Ph.D. student after finishing his Specialist degree in Chemistry at Novosibirsk State University, where he worked on structure and thermodynamics of DNA complexes.
@@ -160,7 +160,8 @@ Our project investigates a flavin-binding protein that forms a light-induced spi
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
       <guid>https://elgetilab.github.io/news/</guid>
-      <description>News Mahdi&#39;s MBD2 paper published in Nucleic Acids Research October 13, 2026 How does a protein find and hold on to one specific mark in the genome? The epigenetic reader MBD2 selectively binds methylated CpG sites in DNA. Using extensive molecular dynamics simulations, our former postdoc Mahdi and coworkers watched MBD2 slide onto its target site within microseconds, and found that once bound it switches between two distinct stable states.</description>
+      <description>News Two new preprints: magnetosensitive maquettes and lipid nanoparticles November 25, 2026 Two collaborations went online as preprints this month:
+&amp;ldquo;Position-dependent conformational landscapes of flavin–tryptophan pairs in designed magnetosensitive protein maquettes&amp;rdquo; with the Solov&amp;rsquo;yov group on ChemRxiv. How a flavin and a tryptophan sit relative to each other inside a designed protein shapes how the pair responds to magnetic fields. This ties in with our HYP*MOL project on flavin maquettes.</description>
     </item>
     
     <item>
@@ -179,8 +180,9 @@ Our project investigates a flavin-binding protein that forms a light-induced spi
       
       <guid>https://elgetilab.github.io/publications/</guid>
       <description>Publications*co-first author, ‡corresponding author
-Schöneberg T, Kleinau G, Elgeti M, Sträter N, Lohse MJ, Scheerer P. Receptors as Biological Sensors: A Function-Centered Framework. Trends in Biochemical Sciences. Accepted
-Volkenandt S, Belyaeva J, Li T, Elgeti M, Metzler R, Imhof P, Williams DC Jr, Bagherpoor Helabad M. Exploring the bistable equilibrium of methylated CpG DNA recognition by the MBD2 protein. (2026) Nucleic Acids Research 54 (19): gkag952. read online | preprint</description>
+Selman E*, Kornblueh J*, Elgeti M, Gerhards L, Solov&amp;rsquo;yov IA. Position-dependent conformational landscapes of flavin–tryptophan pairs in designed magnetosensitive protein maquettes. (2026) ChemRxiv. preprint
+Kampik V, Ammenwerth S, Elgeti M‡, Wölk C. Design of colipids with controlled lateral distance of head group moieties for targeting strategies in the field of lipid-based nanoparticles. (2026) bioRxiv 2026.11.09.765079. preprint
+Schöneberg T, Kleinau G, Elgeti M, Sträter N, Lohse MJ, Scheerer P.</description>
     </item>
     
   </channel>
