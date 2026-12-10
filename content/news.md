@@ -23,6 +23,18 @@ TEXT
 <br><br>
 <hr>
 --->
+<h3 class="f3">AT1R allosteric modulators accepted in Nature Chemical Biology</h3>
+<i>December 10, 2026</i>
+<br><br>
+
+Great news from our collaboration with the Lefkowitz lab at Duke: our paper <i>"Conformational basis of functionally selective allosteric modulation of the angiotensin II type 1 receptor by small molecules"</i> was accepted in Nature Chemical Biology.
+
+Drugs that block the angiotensin receptor AT1R are a mainstay of cardiovascular and renal medicine. Using DNA-encoded library screening, the team discovered the first small molecules that bind AT1R allosterically, outside the site where angiotensin binds. Cryo-EM, our DEER spectroscopy, molecular dynamics and mutagenesis together show where they bind and how they push G protein and β-arrestin signaling in different directions.
+
+Until the paper is out, you can read the [preprint](https://doi.org/10.64898/2026.07.15.736838). Congrats to everyone involved!
+<br><br>
+<hr>
+
 <h3 class="f3">Two new preprints: magnetosensitive maquettes and lipid nanoparticles</h3>
 <i>November 25, 2026</i>
 <br><br>

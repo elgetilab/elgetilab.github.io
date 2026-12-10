@@ -10,6 +10,8 @@ title: Publications
 
 *co-first author, ‡corresponding author
 
+Liu S, Xiao P, **Elgeti M**, Fine EJ, Lucero EY, Vestergaard M, Wang J, Jyothidasan A, Li A, Qu C, Olsen E, Mazis G, Madsen JK, Suomivuori CM, Kim J, Pakharukova N, Rahman R, Kereliuk SM, Koch WJ, Strachan RT, Staus DP, Masoudi A, Hubbell WL, Kahsai AW, Dror RO, Rockman HA, Sun JP, Ahn S, Lefkowitz RJ. Conformational Basis of Functionally Selective Allosteric Modulation of the Angiotensin II type 1 Receptor by Small Molecules. (2026) *Nature Chemical Biology*, accepted. <br>[preprint](https://doi.org/10.64898/2026.07.15.736838)
+
 Selman E\*, Kornblueh J\*, **Elgeti M**, Gerhards L, Solov'yov IA. Position-dependent conformational landscapes of flavin–tryptophan pairs in designed magnetosensitive protein maquettes. (2026) *ChemRxiv*. <br>[preprint](https://doi.org/10.26434/chemrxiv.15012238/v1)
 
 Kampik V, Ammenwerth S, **Elgeti M**‡, Wölk C. Design of colipids with controlled lateral distance of head group moieties for targeting strategies in the field of lipid-based nanoparticles. (2026) *bioRxiv* 2026.11.09.765079. <br>[preprint](https://doi.org/10.64898/2026.11.09.765079)
@@ -21,8 +23,6 @@ Schöneberg T, Kleinau G, **Elgeti M**, Sträter N, Lohse MJ, Scheerer P. Recept
 Volkenandt S, **Belyaeva J**, Li T, **Elgeti M**, Metzler R, Imhof P, Williams DC Jr, **Bagherpoor Helabad M**. Exploring the bistable equilibrium of methylated CpG DNA recognition by the MBD2 protein. (2026) *Nucleic Acids Research 54 (19):* gkag952. <br>[read online](https://doi.org/10.1093/nar/gkag952) | [preprint](https://doi.org/10.1101/2025.06.30.662303)
 
 **Belyaeva J** & **Elgeti M**‡. Reconstructing hidden GPCR conformations and ligand binding modes through integrative DEER modeling. (2026) *Structure,* online ahead of print. <br>[read online](https://doi.org/10.1016/j.str.2026.09.003)
-
-Liu S, Xiao P, **Elgeti M**, Fine EJ, Lucero EY, Vestergaard M, Wang J, Jyothidasan A, Li A, Qu C, Olsen E, Mazis G, Madsen JK, Suomivuori CM, Kim J, Pakharukova N, Rahman R, Kereliuk SM, Koch WJ, Strachan RT, Staus DP, Masoudi A, Hubbell WL, Kahsai AW, Dror RO, Rockman HA, Sun JP, Ahn S, Lefkowitz RJ. Conformational Basis of Functionally Selective Allosteric Modulation of the Angiotensin II type 1 Receptor by Small Molecules. (2026) *bioRxiv* 2026.07.15.736838. <br>[preprint](https://doi.org/10.64898/2026.07.15.736838)
 
 Bergdoll L, **Elgeti M**\*‡, **Belyaeva J**, Zlobin A, Duneau JP, Hubbell WL, Abramson J. Elliptical β-barrel deformation underlies gating in VDAC1. (2026) *Protein Science 35(7):* e70677. <br>[read online](http://dx.doi.org/10.1002/pro.70677)
 
