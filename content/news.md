@@ -54,6 +54,16 @@ Our review <i>"Receptors as biological sensors: a function-centered framework"</
 <br><br>
 <hr>
 
+<h3 class="f3">Congratulations, Lena!</h3>
+<i>October 29, 2026</i>
+<br><br>
+
+Lena Krug has successfully completed her Bachelor's thesis in our lab: <i>"Building up hyperpolarization in LOV proteins with an observer spin"</i>. LOV proteins are blue-light sensors that briefly form strongly spin-polarized radicals when illuminated. Lena asked whether this polarization can be handed over to a nitroxide spin label attached nearby, which could make EPR spectroscopy far more sensitive. Along the way she learned protein expression and purification, site-directed spin labeling, UV/Vis and EPR spectroscopy, spin-labeled three iLOV variants and detected light-induced EPR signals. Her work lays the groundwork for the next experiments in this project.
+
+Thank you for your dedication and persistence, Lena, and all the best for your Master's studies abroad!
+<br><br>
+<hr>
+
 <h3 class="f3">Meet Munin, our research AI agent</h3>
 <i>October 16, 2026</i>
 <br><br>
